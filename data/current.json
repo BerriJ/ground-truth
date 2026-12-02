@@ -11273,7 +11273,7 @@
             "name": "LOBBY + ANNEX",
             "slots": [
               {
-                "bio": "tu nana is the mother of a$$ shaking on the dancefloor. miami bass meets DnB, na$ty basslines & synthesizers meet funk & tribal influences… don’t try and describe her sound, just $hake it.",
+                "bio": "tu nana (‘your mom’) is a newcomer based in cologne, germany. she started djing as an escape from the pressures of day to day life, which is why the dancefloor means freedom for her: freedom for everyone to just let go, be & dance. her sets follow that same idea of freedom, with genre-bending mixes full of heavy basslines with fun melodies & unexpected DnB or reggaetón breaks that will get you dancing. expect to be surprised by edits of songs you know & love mixed with a genre you could have never imagined.\n\nher bass-heavy & fun sound has allowed her to play in clubs in cologne like Garagen, YUCA/CBE and even pride trucks & stages in her first year playing. her goal is to keep growing, evolve her sound and to give a stage to Central American & Salvadoran talent that has historically being overlooked. from el salvador to cologne & now wuppertal: tu nana is incredibly excited to dance with you.",
                 "city": null,
                 "name": "tu nana",
                 "time": null
@@ -11554,14 +11554,37 @@
         "floors": [
           {
             "name": "LOBBY + ANNEX",
-            "slots": [],
+            "slots": [
+              {
+                "bio": "For 30 years, Dash a.k.a. Steffen Korthals has been a driving force in the Ruhr area’s club culture. A DJ, radio presenter, writer, booker and lecturer, he is a widely respected figure on the local music scene. At the heart of it all are his club sets: basslines, energy and emotion, moving between new releases, classics, unreleased tracks and contemporary club sounds.\n\nDash is best known for his drum & bass and jungle sets, including appearances at the award-winning London club night Soul In Motion. He is also the captain of Subport, a widely known and successful night aboard Herr Walter in Dortmund’s harbour. The series takes a deliberately open-minded approach to drum & bass, putting the music and the community first and bringing different generations and styles together.",
+                "city": "Dortmund",
+                "name": "Dash",
+                "time": null
+              },
+              {
+                "bio": "Nogata is a resident alongside Dash at Subport, an open-minded drum & bass night aboard Herr Walter in Dortmund’s harbour. The series puts musical substance and community first, bridges generations and celebrates the many shades of drum & bass and jungle.\n\nGermany’s best-known neurofunk corsair has lately set sail for new musical waters, exploring the depths of Bristol rollers, melodic floaters, vocal tracks and deep, techno-tinged tunes. Just the thing for a night at Open Ground.\n\nThe new sounds Nogata brings to Open Ground continue a journey she began with Dortmund’s Subport and Mannheim’s Circles: exploring the outer realms of drum & bass. The big grin and bass curls are always along for the ride.",
+                "city": "Dortmund, Frankfurt",
+                "name": "Nogata",
+                "time": null
+              },
+              {
+                "bio": "Mantiz is one of Germany’s finest MCs. Schooled in soundsystem culture, reggae, dancehall, dub, drum and bass and jungle alike, she rides the vibe of the night with her lyrics and flow. She threads her lyrics through a maelstrom of basslines at Dortmund’s drum and bass and jungle night Subport and as a core member of Frankfurt’s Presto crew. Pure culture – hold tight, massive!",
+                "city": "Frankfurt, Dortmund",
+                "name": "Mantiz (MC)",
+                "time": null
+              }
+            ],
             "subtitle": "Drinks and DJ selections Free entry"
           }
         ]
       },
       "floors": [
         {
-          "artists": [],
+          "artists": [
+            "Dash",
+            "Nogata",
+            "Mantiz (MC)"
+          ],
           "name": "LOBBY + ANNEX"
         }
       ],
@@ -12054,15 +12077,15 @@
                 "time": null
               },
               {
-                "bio": "N:in has always been attracted to dystopian sounds and unusual rhythms. sometimes more on the soft side, sometimes completely distorted, she explores different genres and connect them through sounddesign or harsh contrasts. Mainly inspired by modern, dupstep influenced club-, deconstructed and experimental approaches\n\nYears spent as a record dealer profoundly shaped Aphasit’s (fka Low Ki) musical identity and his approach to DJing. He thrives on tailoring the right sound to any room while consistently pushing the boundaries of the crowd’s comfort zone. With high technical standards, his mixing seamlessly connects the dots between UK-influenced club music, driving House grooves, twisted Techno, and immersive non-dance-music layers.\n\nAs a core member of the Cologne-based 'Illusion' crew, he has been championing both dance and listening events since 2016. In 2025, he launched his own project, \"supersoft\", further exploring the intersection of electronic club culture and deep listening music & different approaches of consuming music.",
-                "city": "Hamburg / Cologne",
-                "name": "N:in b2b Aphasit",
+                "bio": "N:in has always been attracted to dystopian sounds and unusual rhythms. sometimes more on the soft side, sometimes completely distorted, she explores different genres and connect them through sounddesign or harsh contrasts. Mainly inspired by modern, dupstep influenced club-, deconstructed and experimental approaches",
+                "city": "Hamburg",
+                "name": "n:in b2b Aphasit",
                 "time": null
               },
               {
                 "bio": "Ole B/P is a Wuppertal-born and Cologne-based DJ. His DJ sets aim at balancing functionality with curiosity, maintaining a keen sense of context and curation.As co-founder of Illusion he has been an active part of the Cologne music scene for almost a decade, playing alongside artists like upsammy, Bambounou, OKO DJ and others.\n\nWith his new alias „mmara\", formerly known as Max Scholpp, the Cologne-based DJ, Producer, and Live-Performer embarks on a journey to introduce a newly formed, yet constantly evolving, musical vision. Embracing experimentation and innovation, pushing the boundaries of traditional genres and blending elements from diverse musical influences.",
                 "city": "Cologne",
-                "name": "Ole B/P b2b mmara",
+                "name": "ole b/p b2b mmara",
                 "time": null
               }
             ],
@@ -12085,8 +12108,8 @@
           "artists": [
             "Lee Gamble",
             "Matildnz",
-            "N:in b2b Aphasit",
-            "Ole B/P b2b mmara"
+            "n:in b2b Aphasit",
+            "ole b/p b2b mmara"
           ],
           "name": "ANNEX"
         }
@@ -12353,5 +12376,5 @@
       "url": "https://www.openground.club/en/schedule/2027-02-06"
     }
   ],
-  "scraped_at": "2026-12-01T02:19:09+00:00"
+  "scraped_at": "2026-12-02T02:45:56+00:00"
 }
