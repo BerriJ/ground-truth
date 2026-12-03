@@ -11480,7 +11480,7 @@
       "date_iso": "2026-12-12",
       "date_label": "Sat.12.12.26",
       "detail": {
-        "description": "Freifeld: LOVEDANCIN’ with Louie Vega (6-Hour Extended Set)\n\nLOVEDANCIN’ began with a simple love for music. Its founder Tom Kutsche started throwing parties in Cologne at the age of 17, long before eventually moving to Berlin and starting LOVEDANCIN’.\n\nA defining moment came in 2016, when Tom travelled to Paris to hear Louie Vega play an eight-hour set. That night became a major inspiration for the kind of parties he wanted to create. Long musical journeys across genres, open-minded and diverse dancefloors, and a deep connection through music.\n\nAnd few artists represent that spirit quite like Louie Vega. A defining figure in House Music for more than three decades, the Grammy-winning New Yorker is one half of the legendary Masters At Work alongside Kenny “Dope” Gonzalez and the driving force behind Elements of Life. Throughout his career, he has connected the dots between\nHouse\n,\nDisco\n,\nSoul\n,\nJazz\n,\nLatin\n,\nGospel\nand beyond.\n\nSo when Louie played for LOVEDANCIN’ for the first time in 2023, it was more than just another booking. What began as a musical inspiration years earlier developed into an ongoing connection and friendship, with Louie becoming a special part of the LOVEDANCIN’ story.\n\nOn December 12, that story continues at Open Ground: Louie Vega returns to LOVEDANCIN’ for a special six-hour extended set, joined by Tom.\n\nAdmission 30 €",
+        "description": "Doors open at 21:30\nFreifeld: LOVEDANCIN’ with Louie Vega (6-Hour Extended Set)\n\nLOVEDANCIN’ began with a simple love for music. Its founder Tom Kutsche started throwing parties in Cologne at the age of 17, long before eventually moving to Berlin and starting LOVEDANCIN’.\n\nA defining moment came in 2016, when Tom travelled to Paris to hear Louie Vega play an eight-hour set. That night became a major inspiration for the kind of parties he wanted to create. Long musical journeys across genres, open-minded and diverse dancefloors, and a deep connection through music.\n\nAnd few artists represent that spirit quite like Louie Vega. A defining figure in House Music for more than three decades, the Grammy-winning New Yorker is one half of the legendary Masters At Work alongside Kenny “Dope” Gonzalez and the driving force behind Elements of Life. Throughout his career, he has connected the dots between\nHouse\n,\nDisco\n,\nSoul\n,\nJazz\n,\nLatin\n,\nGospel\nand beyond.\n\nSo when Louie played for LOVEDANCIN’ for the first time in 2023, it was more than just another booking. What began as a musical inspiration years earlier developed into an ongoing connection and friendship, with Louie becoming a special part of the LOVEDANCIN’ story.\n\nOn December 12, that story continues at Open Ground: Louie Vega returns to LOVEDANCIN’ for a special six-hour extended set, joined by Tom.\n\nAdmission 30 €",
         "floors": [
           {
             "name": "FREIFELD",
@@ -11541,7 +11541,7 @@
         "state": "onsale",
         "url": "https://shop.weeztix.com/36fb6c02-8dce-4258-afa1-8c749acb2475/tickets"
       },
-      "time": "22:00–06:00",
+      "time": "21:30–06:00",
       "title": null,
       "url": "https://www.openground.club/en/schedule/2026-12-12"
     },
@@ -11704,14 +11704,58 @@
         "floors": [
           {
             "name": "LOBBY + ANNEX",
-            "slots": [],
+            "slots": [
+              {
+                "bio": "Bass Music, a part of Mogol Soundsystem",
+                "city": "Wuppertal",
+                "name": "Jakob Mokosch & Eden Storm",
+                "time": null
+              },
+              {
+                "bio": "Live Act & Producer ALS420 is deeply rooted in the underground electronic music scene in and around Wuppertal. His influences range from Dub Techno, Dubstep and Roots Reggae to House, Jungle, UK Garage and Hip-Hop. Working with a variety of hardware, he combines hands-on music production with improvisation and a passion for performing live.",
+                "city": "Wuppertal",
+                "name": "ALS420",
+                "time": null
+              },
+              {
+                "bio": "Draw and Shard are based in the Ruhr area and known for their distinct mix of low end heavy Breakbeats and leftfield techno. They are part of the Mogol Sounsystem Crew, based in Wuppertal.\n\nTheir Sets sit in the fault line between mutant techno, breakbeat pressure, dubstep-informed club music and deep dub techno, vith flashes of industrial/EBM grit and Berlin warehouse discipline. It feels tense, nocturnal and physical: rolling subs, broken drums and sharp machine rhythms push forward, while spacious atmospheres and occasional euphoric lifts keep their sets hypnotic rather than relentless.",
+                "city": "Bochum",
+                "name": "Draw & Shard",
+                "time": null
+              },
+              {
+                "bio": "Paul, also known as Augustus, was born in Wuppertal and is deeply rooted in the local music scene. For him, vinyl is far more than just a medium – it is the way he understands DJing. Not out of nostalgia, but out of conviction. He sees playing with records as a conscious and deliberate process that goes far beyond simply mixing tracks: from constantly discovering new music and carefully curating his record collection to connecting different subgenres into a coherent and immersive whole. With every set, he aims to contribute to keeping the culture of vinyl DJing alive.\n\nHis sound moves between hypnotic, minimalistic techno and organic sonic landscapes. Warm textures meet precise, bleep-driven sounds and machine-like rhythms, creating an atmosphere in which individual elements merge together like a living organism. Augustus views his sets as a continuous journey, where groove, tension, and atmosphere always remain at the center.",
+                "city": "Wuppertal",
+                "name": "AUGUSTUS",
+                "time": null
+              },
+              {
+                "bio": "Franky is an emerging DJ whose love for electronic music grew directly out of his work in the club scene—ultimately inspiring him to step behind the decks himself. As a politically active individual, he sees electronic music as inherently political and places great value on keeping the connection to its roots alive.\n\nBy blending techno and dub techno with hypnotic sounds and minimalist elements, leaning heavily on deep frequencies and raw textures, he crafts sets built for a dancefloor driven by relentless momentum and groove.",
+                "city": "Wuppertal",
+                "name": "franky",
+                "time": null
+              },
+              {
+                "bio": "Jonas is a DJ from Wuppertal, delivering sets built around detailed sound design with a broad stylistic range.\n\nHis core is founded on tracks with complex textures—layered percussion, shifting atmospheres, and punchy low-ends that evolve over time—spanning the full spectrum of techno’s depths and drives.\n\nHe ranges from patient builds with deep bass and fine details, to ramping up density for sustained intensity, always adapting to the room's flow without forcing the pace.\n\nJonas Mokosch, one of the Heads behind the Mogol Soundsystem, selects a wide variety of genres and styles. Everything from deep dub to experimental bass music finds a way into his sets.\n\nHe tries to always explore new ways to tell stories with different kinds of energies and styles. Hypnotic dub sets or mind bending genre flips all can happen in his selections.",
+                "city": "Wuppertal",
+                "name": "Jonas & Jonas Mokosch",
+                "time": null
+              }
+            ],
             "subtitle": "Drinks and DJ selections Free entry"
           }
         ]
       },
       "floors": [
         {
-          "artists": [],
+          "artists": [
+            "Jakob Mokosch & Eden Storm",
+            "ALS420",
+            "Draw & Shard",
+            "AUGUSTUS",
+            "franky",
+            "Jonas & Jonas Mokosch"
+          ],
           "name": "LOBBY + ANNEX"
         }
       ],
@@ -11759,9 +11803,45 @@
             "name": "ANNEX",
             "slots": [
               {
+                "bio": "Mogol Soundsystem Crew is the connection between DIY soundsystem culture and electronic underground club sound. The project started out with the idea to open up the local bass music scene in Wuppertal by building a precise and sub-oriented system and doing parties with it, connecting the scene. Over time, a solid crew of regular selectors formed around the system, each one with their own distinctive approach to the art of selection - ranging from deep dub and heavyweight steppers to broken UK rhythms, experimental electronics, and driving 4x4 basslines, always rooted in soundsystem culture and a shared love for low frequencies.\n\nSince the construcion of the first speaker in early 2024, the Soundsystem was featured at multiple cultural hotspots of Wuppertal and the surrounding area, delivering proper sound to the city, while creating a community for like-minded people. The selectors came together at several occasions to host parties in the city and did events at local spots like bars, Loch, the Café23 or at Open Ground Clubnights.",
+                "city": "Wuppertal",
+                "name": "Mogol Soundsystem Crew",
+                "time": null
+              },
+              {
+                "bio": "Introducing groovHer – a DJ duo based in Wuppertal. They spin electronic music: dub, breakbeat, 2-step and 80/90’s techno/house. No gimmicks – just deep cuts, raw energy, and a shared love for sound.",
+                "city": "Wuppertal",
+                "name": "groovHer",
+                "time": null
+              },
+              {
+                "bio": "SanLeo, Italian born in Wuppertal and raised in Milan, returned to his adopted home in 2020. Back in town, he quickly put down roots in the local electro scene and has since been exploring the delights of the electronic realms with records ranging from dub and techno to breaks and drum & bass, securing himself a residency at the local Mauke Club.\nAs newface of raveagainst and at regular appearances in and outside Wuppertal, he shows off his skills behind the decks with select sets of lost sounds spanning genres and eras.\n\nBorn in 1999, Elmaskaya has been exploring the electronic scene and its backyards since 2016 and quickly found deep love for experimental soundscapes, acid-influenced bass and excessive but mutually caring dance spaces, which he has since tried to recreate and evolve as host and co-founder of the Rave Against The Machine series, originated as off-location at Autonomes Zentrum Wuppertal",
+                "city": "Wuppertal",
+                "name": "Rave Against The Machine",
+                "time": null
+              },
+              {
+                "bio": "Die aufstrebende Künstlerin Frau Beji aus Dortmund verbindet nordafrikanische Wurzeln mit Afroelektronischer Musik und bringt damit eine einzigartige Mischung auf die Bühne. Als DJ möchte sie mit ihrer Musik das Publikum auf eine Reise mitnehmen und ihnen Emotionen und ein Gefühl von Inspiration vermitteln. Dabei fühlt sich Frau Beji tief mit der Afroelektronischen Musik verbunden und spielt Genres wie Afrohouse, Afrotech und Melodic -House & Techno. Ihre Sets zeichnen sich jedoch nicht nur durch musikalische Vielfalt aus, sondern auch durch eine spirituelle Atmosphäre. Sie schafft mit ihrer Musik eine Atmosphäre, die uns auf eine Reise mitnimmt und uns ein unvergessliches Erlebnis bietet.\nDurch Einbindung ihrer nordafrikanischen Wurzeln mit modernen Klängen schafft sie eine einzigartige musikalische Vision, die Brücken zwischen Kulturen baut und Menschen zusammenbringt. Wir sind gespannt auf weitere Auftritte von und freuen uns darauf, an ihrer einzigartigen Vision teil zu haben. Außerdem ist Sie Mitglied im DJ Kollektiv BARULHO WORLD aus Dortmund.\nPiccell is a DJ, producer, and the founder of Barulho, a collective pushing Afro-electronic music and local club culture in Germany. His sound blends AfroTech, Gqom, Kuduro, and Hardgroove, fueled by live elements and his signature MPC. With deep roots in Angola and Germany, Piccell’s sets and productions reflect a unique cultural fusion. Through Barulho, he’s building a label and creating spaces for artists and audiences to connect, while redefining what the local scene can be.",
+                "city": "Dortmund",
+                "name": "Barulho World",
+                "time": null
+              },
+              {
+                "bio": "PRUDE is a Wuppertal-based DJ and producer collective.\nFormed by DJ Frank, Maruhni and paaradoxx, PRUDE connects club culture with community work through events and workshops.\nSince 2022 PRUDE brings together established artists and newcomers, creating spaces for movement and shared practice. The collective currently holds a residency at Gewölbe Cologne and regularly hosts workshops and events across NRW.",
+                "city": "Wuppertal",
+                "name": "Prude",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": "Wuppertal",
+                "name": "Sequence",
+                "time": null
+              },
+              {
                 "bio": null,
                 "city": null,
-                "name": "...",
+                "name": "Recaved",
                 "time": null
               }
             ],
@@ -11780,7 +11860,13 @@
         },
         {
           "artists": [
-            "..."
+            "Mogol Soundsystem Crew",
+            "groovHer",
+            "Rave Against The Machine",
+            "Barulho World",
+            "Prude",
+            "Sequence",
+            "Recaved"
           ],
           "name": "ANNEX"
         }
@@ -12376,5 +12462,5 @@
       "url": "https://www.openground.club/en/schedule/2027-02-06"
     }
   ],
-  "scraped_at": "2026-12-02T02:45:56+00:00"
+  "scraped_at": "2026-12-03T07:34:31+00:00"
 }
