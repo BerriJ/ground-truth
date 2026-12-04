@@ -12290,9 +12290,9 @@
             "name": "FREIFELD",
             "slots": [
               {
-                "bio": "As one of the Co founders of Schleuse Eins, he became an integral part of the Cologne local scene in the last 5 years. Raphi as he is called by his friends, does not hesitate to push boundaries in style. His musical journey is always on groove between Bass, House and Techno.",
-                "city": "Cologne",
-                "name": "Raphael Hansen b2b ...",
+                "bio": "Yamour is a Berlin-born DJ who focuses on intentional, storytelling selections - music that carries vision, weight and emotional depth. Drawing from a wide palette of records, she moves fluidly between old school and contemporary sounds, presenting her vinyl-only sets through a stripped-back mixing style that lets the music speak for itself.\n\nHer musical foundation was substantially shaped by her hometown’s nightlife and having worked four formative years at record shop Hard Wax. Since her DJ debut at Heideglühen in 2022, she has steadily expanded onto international lineups, returning to Waking Life annually since 2023 and becoming a regular presence at Panorama Bar.\n\nBeyond the booth, Yamour was part of the core team behind Good2U Festival, where she co-curated the lineup across its first three editions and helped shape its early identity. Furthermore, she is a regular at Giegling showcases and holds a DJ residency at Blitz Club, Munich.\n\nAs one of the Co founders of Schleuse Eins, he became an integral part of the Cologne local scene in the last 5 years. Raphi as he is called by his friends, does not hesitate to push boundaries in style. His musical journey is always on groove between Bass, House and Techno.",
+                "city": "Berlin / Cologne",
+                "name": "Yamour b2b Raphael Hansen",
                 "time": null
               },
               {
@@ -12351,7 +12351,7 @@
       "floors": [
         {
           "artists": [
-            "Raphael Hansen b2b ...",
+            "Yamour b2b Raphael Hansen",
             "ATEQ",
             "DJ Deep",
             "Pancratio"
@@ -12462,5 +12462,5 @@
       "url": "https://www.openground.club/en/schedule/2027-02-06"
     }
   ],
-  "scraped_at": "2026-12-03T07:34:31+00:00"
+  "scraped_at": "2026-12-04T07:59:00+00:00"
 }
