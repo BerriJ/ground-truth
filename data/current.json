@@ -12460,7 +12460,154 @@
       "time": "20:00–06:00",
       "title": null,
       "url": "https://www.openground.club/en/schedule/2027-02-06"
+    },
+    {
+      "category": "Special Event",
+      "date_iso": "2027-02-26",
+      "date_label": "Fri.26.02.27",
+      "detail": {
+        "description": "Admission 25 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Born in 1734, Nullmeridian has been passionate about music for a long time, spending endless hours digging for unknown gems, eternal classics and fresh releases. When she was put on the FBI’s most wanted list for dropping too many bangers, she mysteriously vanished only to return in the 21st century as half human, half ghost and half dolphin to haunt local dancefloors and the Callshop Radio airwaves with a mixture of Garage, Dubstep, Bass, Baltimore Club, Electro, Footwork and everything beyond and in between.",
+                "city": "Cologne",
+                "name": "Nullmeridian",
+                "time": null
+              },
+              {
+                "bio": "Meticulous, fearless, and restless. Brenda is a unique producer in his environment. For the past years, he has galloped through various styles and spaces, establishing himself as a figure that is hard to define but inevitably captivating.\n\nSound design meets latin club dancefloor through the experience and technique of Manuel Puerta, an architect who embraces a modern idea of \"plunder-techno\" a collage of native rhythms from Colombia, Latin America, and the Global South, intertwined with the most traditional genres of club music. This approach has shaped him into an unpredictable artist, navigating the boundless universes of dembow, cumbia, djembe, gqom and bass music in general, while incorporating memorable melodies and textures reminiscent of soundscapes close to IDM and deconstructed club music.",
+                "city": "Bogotá",
+                "name": "Brenda",
+                "time": null
+              },
+              {
+                "bio": "Avalon Emerson is a highly respected DJ, producer, and multidisciplinary artist known for her emotionally rich, genre-defying approach to electronic music.\n\nAvalon Emerson's selections reflect a deep knowledge of house, techno, new wave, EBM and rave, as well as the experience of an adaptable selector. Her style transcends the confines of time or genre by recontextualizing dance music from previous eras among contemporary sounds and her own productions and edits. In the past few years, she became a regular across all floors of Berlin's famous Berghain nightclub and played at major festivals like Coachella and Pitchfork. In 2019, she launched her own international series of events named 9000 Dreams, which entailed all-night-long solo marathon DJ sets and club line-ups that she curated. And that's in addition to the steady stream of original music that she's issued on various respected electronic music labels like AD 93 (FK A Whities) and Ghostly International imprint Spectral Sound. She released her entry into the esteemed DJ-Kicks series in 2020. Her debut album, & the Charm, was released on her own Another Dove label in 2023.",
+                "city": null,
+                "name": "Avalon Emerson",
+                "time": null
+              }
+            ],
+            "subtitle": "Avalon Emerson pres. 9000 Dreams at Open Ground"
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "juno.j (they/them) is part of Cologne based hyperlove collective. Spanning a broad spectrum of trance, house, techno and garage grooves, their sets deliver a driving, bouncy sound, always spiced up with catchy vocals. They seamlessly combine fast-paced beats and stimulating melodic parts into a euphoric mix that serves a highly energetic atmosphere.",
+                "city": "Cologne",
+                "name": "juno.j",
+                "time": null
+              },
+              {
+                "bio": "Slaymira (she/her) is a DJ, aspiring producer, part of the @Hyperlovecollective and co-founder of @koelnchella. Drawing from global club music, UK bass, electro and breaks, with a soft spot for Detroit techno, she blends fa- miliar bangers with unexpected finds, bending genres and keeping dancefloors on their toes. Expect the unexpected, but don‘t expect to stand still.\n\nDJ ASS TITS is part of @hyperlovecollective and co-founder of the queer music festival @koelnchella. For some time now, Hyperlovecollective has had a residency at Cologne‘s Jaki Club. They are using this as an opportunity to give queer flinta* artists this stage and create a club night where all participants can feel comfortable. Since April 2026, DJ ASS TITS is co-hosting the show “i hope this finds you well” on @dublab.de, where she expresses her love of ambient music together with paaradoxx and their guests. DJ ASS TITS‘ sound crosses genres, moving predominantly within a spectrum between breakbeat, electro, acid house, and techno. But it doesn‘t matter, as long as it gets your a$$es $haking.",
+                "city": "Cologne",
+                "name": "Slaymira b2b DJ Ass Tits",
+                "time": null
+              },
+              {
+                "bio": "KLARYOKO is a Hamburg based DJ, resident at the notorious @synthetic__love_ events host of her radio show @funkyfrech, and recently launched her own UK music oriented party series @chopshop___ with bestie, DJ and producer @philorbn at the iconic @pudel_com. Behind the decks, KLARYOKO sweeps you aways with her high-energy sets. Known for her genre-defying song selection and seamless blends of electronic beats with organic grooves, she’s guaranteed to keep you on your toes all day n night.",
+                "city": "Hamburg",
+                "name": "KLARYOKO",
+                "time": null
+              },
+              {
+                "bio": "Annemalie moves between techno, proggy house, and trance – tied together by organic drums, breakbeats, and sexy vocals. Her sets are versatile, full of tension, and always crafted for the moment. She doesn’t follow a strict formula, but knows how to shape energy – from hypnotic and driving to euphoric and raw. Along the way, she weaves together different rhythms, breaks dynamics, and creates a groove that feels both surprising and familiar.",
+                "city": null,
+                "name": "Annemalie",
+                "time": null
+              }
+            ],
+            "subtitle": "Akt at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Nullmeridian",
+            "Brenda",
+            "Avalon Emerson"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "juno.j",
+            "Slaymira b2b DJ Ass Tits",
+            "KLARYOKO",
+            "Annemalie"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-02-26",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/fbc0da7c-905a-4fe1-bd1c-b1a9e3019620/tickets"
+      },
+      "time": "22:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-02-26"
+    },
+    {
+      "category": "Special Event",
+      "date_iso": "2027-03-05",
+      "date_label": "Fri.05.03.27",
+      "detail": {
+        "description": "Admission 30 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "ABA SHANTI-I is a sound system operator and dub producer from the UK. Aba and his sound system have been playing through UK and Europe for over 30 years. He has been a resident sound system at Notting Hill Carnival since 1993 and was voted the No. 1 DJ in the World by DJ Magazine in the same year.\n\nAba Shanti-I sound system plays music in the roots reggae and dub style. He cites, Dennis Brown, Bob Marley, Junior Delgado, Yabby You and Prince Lincoln as inspiration. The original tracks are usually supplemented by reverb, delays and effects to generate his distinctive sound.\n\nWhile deejaying for the Jah Tubby's sound system, Aba Shanti-I was known as Jasmine Joe. In 1990, Aba took over the running of the Jah Tubby's sound system, debuting at the Leicester carnival. Since then, Aba Shanti-I and his sound system play regularly in the UK, with residencies at the Notting Hill Carnival since 1993, Leicester Carnival and the University of Dub as well as all over Europe, with appearances in US, Mexico, Brazil, Peru’, Japan and many other locations. Aba Shanti-I has produced and recorded with his brother Blood Shanti and the band the Shanti-Ites, releasing records on their own Falasha imprint. Their first record, Tear Down Babylon was released in 1993. Aba Shanti-I currently has a studio in Hackney, London.\n\nAba Shanti-I was a founder sound system of the University of Dub in the late 1990s and has been a regular ever since.",
+                "city": "London",
+                "name": "Aba Shanti-I",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": null,
+                "city": null,
+                "name": "...",
+                "time": null
+              }
+            ],
+            "subtitle": "Barulho World at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Aba Shanti-I"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "..."
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-03-05",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/5576226f-10c2-43a4-a23c-ada2a83b85cc/tickets"
+      },
+      "time": "22:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-04T07:59:00+00:00"
+  "scraped_at": "2026-12-04T20:55:46+00:00"
 }
