@@ -11326,7 +11326,7 @@
       "date_iso": "2026-12-05",
       "date_label": "Sat.05.12.26",
       "detail": {
-        "description": "Annex\n: Back to Open Ground on December 5th, once again in the simply perfect Annex room, featuring a DJ set by opo, live sets by Tropa Macaca and Rudi J, plus some warm-up action by the Meakusma DJs. This night celebrates the release of a 10inch by Tropa Macaca on Meakusma.\n\nAnd yes, there will once again be a\nshuttle bus\n, leaving from Brussels, stopping in Eupen, and then going straight to Open Ground. And back the morning after, of course.\n\nAdmission 25 €",
+        "description": "Annex\n: Back to Open Ground on December 5th, once again in the simply perfect Annex room, featuring a DJ set by opo, live sets by Tropa Macaca and Rudi J, plus some warm-up action by the Meakusma DJs. This night celebrates the release of a 10inch by Tropa Macaca on Meakusma.\n\nAnd yes, there will once again be a\nshuttle bus\n, leaving from Brussels, stopping in Eupen, and then going straight to Open Ground. And back the morning after, of course.\n\nsold out.",
         "floors": [
           {
             "name": "FREIFELD",
@@ -11412,8 +11412,8 @@
       ],
       "id": "2026-12-05",
       "ticket": {
-        "state": "onsale",
-        "url": "https://shop.weeztix.com/bf323d1c-1d19-498c-a849-8f3f79272e84/tickets"
+        "state": "soldout",
+        "url": null
       },
       "time": "22:00–06:00",
       "title": null,
@@ -12609,5 +12609,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-05T07:55:35+00:00"
+  "scraped_at": "2026-12-05T20:35:23+00:00"
 }
