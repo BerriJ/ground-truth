@@ -11769,6 +11769,24 @@
       "url": "https://www.openground.club/en/schedule/2026-12-24"
     },
     {
+      "category": "Workshop",
+      "date_iso": "2026-12-26",
+      "date_label": "Sat.26.12.26",
+      "detail": {
+        "description": "In this workshop, we will take a deep dive into Open Ground's Funktion-One System, the human hearing and the room acoustics.\nExpect to hear lots of music - no prior knowledge is needed.\nHannes Volk is part of the team that designed and tuned the systems at Open Ground.\nHe is a Funktion-One support engineer, dealer and rental partner.\nSpace is limited for the talk - first come first served\n(Entry with Clubnight ticket)",
+        "floors": []
+      },
+      "floors": [],
+      "id": "2026-12-26-bring-your-ears-workshop-with-hannes-volk",
+      "ticket": {
+        "state": "free",
+        "url": null
+      },
+      "time": "21:00–22:00",
+      "title": "Bring your ears - Workshop with Hannes Volk",
+      "url": "https://www.openground.club/en/schedule/2026-12-26-bring-your-ears-workshop-with-hannes-volk"
+    },
+    {
       "category": "Clubnight",
       "date_iso": "2026-12-26",
       "date_label": "Sat.26.12.26",
@@ -11815,9 +11833,9 @@
                 "time": null
               },
               {
-                "bio": "SanLeo, Italian born in Wuppertal and raised in Milan, returned to his adopted home in 2020. Back in town, he quickly put down roots in the local electro scene and has since been exploring the delights of the electronic realms with records ranging from dub and techno to breaks and drum & bass, securing himself a residency at the local Mauke Club.\nAs newface of raveagainst and at regular appearances in and outside Wuppertal, he shows off his skills behind the decks with select sets of lost sounds spanning genres and eras.\n\nBorn in 1999, Elmaskaya has been exploring the electronic scene and its backyards since 2016 and quickly found deep love for experimental soundscapes, acid-influenced bass and excessive but mutually caring dance spaces, which he has since tried to recreate and evolve as host and co-founder of the Rave Against The Machine series, originated as off-location at Autonomes Zentrum Wuppertal",
+                "bio": "Born in 1999, Elmaskaya has been exploring the electronic scene and its backyards since 2016 and quickly found deep love for experimental soundscapes, acid-influenced bass and excessive but mutually caring dance spaces, which he has since tried to recreate and evolve as host and co-founder of the Rave Against The Machine series, originated as off-location at Autonomes Zentrum Wuppertal",
                 "city": "Wuppertal",
-                "name": "Rave Against The Machine",
+                "name": "Elmaskaya",
                 "time": null
               },
               {
@@ -11862,7 +11880,7 @@
           "artists": [
             "Mogol Soundsystem Crew",
             "groovHer",
-            "Rave Against The Machine",
+            "Elmaskaya",
             "Barulho World",
             "Prude",
             "Sequence",
@@ -12121,7 +12139,7 @@
                 "time": null
               },
               {
-                "bio": "Emerging from the bustling, raw energy of North Jakarta’s ghettos, Kasimyn thrives at the intersection of cultural roots and sonic futurism. A DJ, producer, and one half of Gabber Modus Operandi (GMO), his artistry has been celebrated as a mayhem of anti-aesthetic fun and featured in Boiler Room’s explorations of global rave culture. His solo and collaborative works traverse a hyper-kaleidoscopic range of influences, from gabber and grindcore to Indonesian jathilan trance rituals, forging new pathways between the traditional and the avant-garde in thrillingly unpredictable ways. GMO’s sound obliterates boundaries, fusing high-BPM chaos with distinctly Indonesian musical traditions like dangdut koplo and funkot, blasting out ecstatic cultural collisions, while his solo project Hulubalang explores speculative futures of Indonesian dance music.Kasimyn’s fascination with distortion—not just as a sound but as a concept tied to postcolonial identity—has fueled his projects. Influenced by thinkers like Wendy Brown, he approaches distortion as a means to destroy something for the future. His work extends into deep research on Southeast Asia’s harmonic scales, pelog and slendro, blending these ancient systems with modern club dynamics. Whether spinning sets that traverse house, hip-hop, gabber, and ambient soundscapes or contributing to Björk’s Fossor, Kasimyn’s artistry is rooted in a vision of liberation: musically, politically, and spiritually.",
+                "bio": "Emerging from the bustling, raw energy of North Jakarta’s ghettos, Kasimyn thrives at the intersection of cultural roots and sonic futurism. A DJ, producer, and one half of Gabber Modus Operandi (GMO), his artistry has been celebrated as a mayhem of anti-aesthetic fun and featured in Boiler Room’s explorations of global rave culture. His solo and collaborative works traverse a hyper-kaleidoscopic range of influences, from gabber and grindcore to Indonesian jathilan trance rituals, forging new pathways between the traditional and the avant-garde in thrillingly unpredictable ways. GMO’s sound obliterates boundaries, fusing high-BPM chaos with distinctly Indonesian musical traditions like dangdut koplo and funkot, blasting out ecstatic cultural collisions, while his solo project Hulubalang explores speculative futures of Indonesian dance music.\n\nKasimyn’s fascination with distortion—not just as a sound but as a concept tied to postcolonial identity—has fueled his projects. Influenced by thinkers like Wendy Brown, he approaches distortion as a means to destroy something for the future. His work extends into deep research on Southeast Asia’s harmonic scales, pelog and slendro, blending these ancient systems with modern club dynamics. Whether spinning sets that traverse house, hip-hop, gabber, and ambient soundscapes or contributing to Björk’s Fossor, Kasimyn’s artistry is rooted in a vision of liberation: musically, politically, and spiritually.",
                 "city": null,
                 "name": "Kasimyn",
                 "time": null
@@ -12163,9 +12181,9 @@
                 "time": null
               },
               {
-                "bio": "N:in has always been attracted to dystopian sounds and unusual rhythms. sometimes more on the soft side, sometimes completely distorted, she explores different genres and connect them through sounddesign or harsh contrasts. Mainly inspired by modern, dupstep influenced club-, deconstructed and experimental approaches",
-                "city": "Hamburg",
-                "name": "n:in b2b Aphasit",
+                "bio": "N:in has always been attracted to dystopian sounds and unusual rhythms. sometimes more on the soft side, sometimes completely distorted, she explores different genres and connect them through sounddesign or harsh contrasts. Mainly inspired by modern, dupstep influenced club-, deconstructed and experimental approaches\n\nYears spent as a record dealer profoundly shaped Aphasit’s (fka Low Ki) musical identity and his approach to DJing. He thrives on tailoring the right sound to any room while consistently pushing the boundaries of the crowd’s comfort zone. With high technical standards, his mixing seamlessly connects the dots between UK-influenced club music, driving House grooves, twisted Techno, and immersive non-dance-music layers.\n\nAs a core member of the Cologne-based 'Illusion' crew, he has been championing both dance and listening events since 2016. In 2025, he launched his own project, \"supersoft\", further exploring the intersection of electronic club culture and deep listening music & different approaches of consuming music.",
+                "city": "Hamburg / Cologne",
+                "name": "n:in b2b aphasit",
                 "time": null
               },
               {
@@ -12194,7 +12212,7 @@
           "artists": [
             "Lee Gamble",
             "Matildnz",
-            "n:in b2b Aphasit",
+            "n:in b2b aphasit",
             "ole b/p b2b mmara"
           ],
           "name": "ANNEX"
@@ -12609,5 +12627,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-07T08:23:11+00:00"
+  "scraped_at": "2026-12-08T18:37:50+00:00"
 }
