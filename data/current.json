@@ -11931,12 +11931,6 @@
                 "city": "Amsterdam",
                 "name": "mad miran",
                 "time": null
-              },
-              {
-                "bio": null,
-                "city": null,
-                "name": "...",
-                "time": null
               }
             ],
             "subtitle": null
@@ -11961,8 +11955,7 @@
             "Mark Ernestus",
             "Rezzett (live)",
             "Josey Rebelle",
-            "mad miran",
-            "..."
+            "mad miran"
           ],
           "name": "FREIFELD"
         },
@@ -12627,5 +12620,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-08T18:37:50+00:00"
+  "scraped_at": "2026-12-09T11:33:35+00:00"
 }
