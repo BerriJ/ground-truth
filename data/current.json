@@ -12116,11 +12116,63 @@
       "url": "https://www.openground.club/en/schedule/2027-01-09"
     },
     {
+      "category": "Open Lobby",
+      "date_iso": "2027-01-14",
+      "date_label": "Thu.14.01.27",
+      "detail": {
+        "description": null,
+        "floors": [
+          {
+            "name": "LOBBY + ANNEX",
+            "slots": [
+              {
+                "bio": "Køps sind Kathi + Tom aus Altrip. Sie machen elektronische Musik mit tiefen Bässen und Liebe zum Detail.",
+                "city": "Altrip",
+                "name": "Køps",
+                "time": null
+              },
+              {
+                "bio": "sofiverse ist DJ und Creative aus Düsseldorf und bringt Sounds aus dem Outer Space ins Hier und Jetzt. In ihren Sets treffen verschiedene Genres und Einflüsse aufeinander – meistens melodisch und basslastig, immer mit Energie und Lust auf unerwartete Twists. So vielseitig wie sie selbst sind auch ihre Sets: immersive Trips durch das sofiverse, die vor allem eines sollen – gute Laune machen, überraschen und den Moment schaffen, in dem man sich einfach in der Musik verliert.",
+                "city": "Düsseldorf",
+                "name": "sofiverse",
+                "time": null
+              },
+              {
+                "bio": "Greta Perola, born and raised in Bochum, is part of a new wave of selectors emerging\nfrom the Ruhr area’s electronic music scene.\n\nBelieving that anything can resonate when placed in the right moment, breaking\nboundaries and exploring genres are key parts of her musical identity.\nHer sound blends old-school influences with contemporary club energy, moving through\nall kinds of house into electro and breaks, driven by a passion for acid and synthesizers.\n\nComing straight from the heart, made for the floor!",
+                "city": "Bochum",
+                "name": "Greta Perola",
+                "time": null
+              }
+            ],
+            "subtitle": "Drinks and DJ selections Free entry"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Køps",
+            "sofiverse",
+            "Greta Perola"
+          ],
+          "name": "LOBBY + ANNEX"
+        }
+      ],
+      "id": "2027-01-14",
+      "ticket": {
+        "state": "free",
+        "url": null
+      },
+      "time": "20:00–00:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-01-14"
+    },
+    {
       "category": "Extended Clubnight",
       "date_iso": "2027-01-16",
       "date_label": "Sat.16.01.27",
       "detail": {
-        "description": "Following its February 2026 debut, Hyper Real returns on January 16th for its first extended session: a concert followed by a\nbass-heavy\nclub marathon.\n\nOpening the evening: Manchester/Berlin duo Space Afrika live on the custom-built rig. Fresh off Quiet Storm, their\nindustrial-noir\nsound has turned more orchestral and raw. Blending\ntrip-hop\n,\nambient\n, and\nlow-end pressure\n, their set will use every decibel of Open Ground's\nsub-bass\nbefore the strobes kick in.\n\nKicking off the night shift is Bali-born DJ and producer Kasimyn, one half of Gabber Modus Operandi and co-producer of Björk's Fossora. His solo sets splice\nIndonesian trance\nand\ngamelan\ninto blistering,\nhigh-BPM\nclub hybrids.\n\nBelfast-born producer Kessler will summon razor-sharp\nelectro\nand\nbreakbeats\nfrom hardware.\n\nAhead of his solo Hyperdub debut in February,\njungle\nprodigy Tim Reaper will bring his encyclopedic\namen break\nscience and\nhardcore\nfuturism\n.\n\nHong Kong-born\ndrum & bass\ninnovator gyrofield will go b2b with Hyper Real founder Opium Hum:\nhyper-modern breaks\n,\nacid-laced techno\n, and dystopian club tools.\n\nHyper Real is a global community and traveling party series of rave misfits united by underground sound without borders.\n\nAdmission 25 €",
+        "description": "Freifeld:\n\nFollowing its February 2026 debut, Hyper Real returns on January 16th for its first extended session: a concert followed by a\nbass-heavy\nclub marathon.\n\nOpening the evening: Manchester/Berlin duo Space Afrika live on the custom-built rig. Fresh off Quiet Storm, their\nindustrial-noir\nsound has turned more orchestral and raw. Blending\ntrip-hop\n,\nambient\n, and\nlow-end pressure\n, their set will use every decibel of Open Ground's\nsub-bass\nbefore the strobes kick in.\n\nKicking off the night shift is Bali-born DJ and producer Kasimyn, one half of Gabber Modus Operandi and co-producer of Björk's Fossora. His solo sets splice\nIndonesian trance\nand\ngamelan\ninto blistering,\nhigh-BPM\nclub hybrids.\n\nBelfast-born producer Kessler will summon razor-sharp\nelectro\nand\nbreakbeats\nfrom hardware.\n\nAhead of his solo Hyperdub debut in February,\njungle\nprodigy Tim Reaper will bring his encyclopedic\namen break\nscience and\nhardcore\nfuturism\n.\n\nHong Kong-born\ndrum & bass\ninnovator gyrofield will go b2b with Hyper Real founder Opium Hum:\nhyper-modern breaks\n,\nacid-laced techno\n, and dystopian club tools.\n\nHyper Real is a global community and traveling party series of rave misfits united by underground sound without borders.\n\nAnnex:\n\nFor this extended night, Cologne’s Illusion crew takes over the Annex with a stacked lineup of guests, headlined by London-based DJ, producer, musician, and composer Lee Gamble. For over two decades, Gamble has pushed the boundaries of both listening and club contexts through his own productions and his label, UIQ.\n\nJoining him is Illusion’s close friend matildnz, the interdisciplinary artist actively shaping the subculture in her hometown of Witten, both solo and as part of the Ivory crew. Hamburg-based DJ and producer n:in (aura / breakfest) makes her club debut alongside Illusion’s Aphasit, before long-standing residents ole b/p and mmara close things out with a b2b.\n\nAdmission 25 €",
         "floors": [
           {
             "name": "FREIFELD",
@@ -12221,6 +12273,58 @@
       "url": "https://www.openground.club/en/schedule/2027-01-16"
     },
     {
+      "category": "Open Lobby",
+      "date_iso": "2027-01-21",
+      "date_label": "Thu.21.01.27",
+      "detail": {
+        "description": null,
+        "floors": [
+          {
+            "name": "LOBBY + ANNEX",
+            "slots": [
+              {
+                "bio": "DJ Durstlöscher has been active in Aachen, Cologne and the surrounding area for over five years, becoming a staple of the local scene.\n\nStarting out with jungle and garage, her sound has gradually evolved to incorporate classic techno and tech house influences.\n\nPlaying mostly vinyl, her sets are never predictable and always exploring the sweet spot between breakbeat, 4-to-the-floor, and the driving rhythms of the '90s.",
+                "city": "Bielefeld",
+                "name": "DJ Durstlöscher",
+                "time": null
+              },
+              {
+                "bio": "Aiim & CA9 are Düsseldorf based producers/DJs aswell as founders of their Label Electronic Underground. Their sound is nothing more or less than electronic music, fusing genre and timeline boundaries but always making sure to wake up the floor.",
+                "city": "Düsseldorf",
+                "name": "Aiim & Caninetoothfairy",
+                "time": null
+              },
+              {
+                "bio": "Miezibub is a NRW-based DJ with a deep-rooted love for drum & bass, jungle and the UK sound. Blending dark, deep and soulful rollers with liquid nostalgia, old-school warmth and unexpected twists, her sets move between drum & bass, breaks, garage, dubstep and jungle. Expect emotional journeys, playful selections and a touch of romanticism — always rooted in the love of the music and the dancefloor.",
+                "city": "Cologne",
+                "name": "Miezibub",
+                "time": null
+              }
+            ],
+            "subtitle": "Drinks and DJ selections Free entry"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "DJ Durstlöscher",
+            "Aiim & Caninetoothfairy",
+            "Miezibub"
+          ],
+          "name": "LOBBY + ANNEX"
+        }
+      ],
+      "id": "2027-01-21",
+      "ticket": {
+        "state": "free",
+        "url": null
+      },
+      "time": "20:00–00:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-01-21"
+    },
+    {
       "category": "Clubnight",
       "date_iso": "2027-01-23",
       "date_label": "Sat.23.01.27",
@@ -12289,6 +12393,51 @@
       "time": "22:00–06:00",
       "title": null,
       "url": "https://www.openground.club/en/schedule/2027-01-23"
+    },
+    {
+      "category": "Open Lobby",
+      "date_iso": "2027-01-28",
+      "date_label": "Thu.28.01.27",
+      "detail": {
+        "description": null,
+        "floors": [
+          {
+            "name": "LOBBY + ANNEX",
+            "slots": [
+              {
+                "bio": "Sian O’Neill, aka Lingy is making waves in the Düsseldorf music scene with her irresistible blend of sexy style and sound. Lingerie designer by day and selector by night, she’s gone from rookie to resident in a short time, securing a residency at rising NRW hotspot, Giselle. Along the way, Lingy has graced the decks of the legendary\nSalon Des Amateurs, Benelux Bar, Urpsrung Fi, Gewoelbe,\nSchleuse Zwei\nwarming up for legends in the scene such as Cinthie, Call Super, Krystal Klear and Wolfram.\nSian also is heavily into radio both for music discovery but also has had her own airtime on\nNTS Radio, Rinse FM, Sigil, Voices Radio, ChuntFM\nand lastly\nCallshop Radio\nwhere she is a monthly resident.",
+                "city": "Düsseldorf",
+                "name": "Lingy",
+                "time": null
+              },
+              {
+                "bio": "Polschi\n, a vet behind the decks and on the dancefloor with over two decades of experience brings unparalleled technical skills and a slick vinyl collection to the table. From the mid 2000s scenes of Cologne, Düsseldorf and Aachen to iconic parties alongside Palms Trax, Call Super, Hunee, Ben UFO, Leon Vynehall, Serge (Clone Rec.), Boddika, Night Slugs, Naomi, Prance and many more, his reputation as a sophisticated curator is well earned.Polschi has graced venues such as\nSalon Des Amateurs, Gewölbe, Odonien, The Gate\nand many more. Radio wise he has a residency at the\nCallshop Radio\nand also made appearances on\nNTS, and Cosmo WDR\n. His connection to the Düsseldorf scene runs deep - Phil is a co founder of the city’s newest listening Bar Giselle.",
+                "city": "Düsseldorf",
+                "name": "Polschi",
+                "time": null
+              }
+            ],
+            "subtitle": "Drinks and DJ selections Free entry"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Lingy",
+            "Polschi"
+          ],
+          "name": "LOBBY + ANNEX"
+        }
+      ],
+      "id": "2027-01-28",
+      "ticket": {
+        "state": "free",
+        "url": null
+      },
+      "time": "20:00–00:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-01-28"
     },
     {
       "category": "Clubnight",
@@ -12620,5 +12769,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-10T03:11:55+00:00"
+  "scraped_at": "2026-12-10T22:54:51+00:00"
 }
