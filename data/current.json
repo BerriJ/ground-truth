@@ -11931,6 +11931,12 @@
                 "city": "Amsterdam",
                 "name": "mad miran",
                 "time": null
+              },
+              {
+                "bio": "Mali Larrington-Nelson AKA Shy One lives and breathes the eclecticism and diversity of her DJ sets and productions. Having started off DJing on pirate radio as a teenager, Shy One has been exposed to and influenced by the full spectrum of sounds her hometown of London has birthed and nurtured over the years. As with many young Londoners at the time, grime and the wider family of indigenous London club music was what gave Shy One the passion to pursue music as more than a pastime. Obsessively collecting white labels by some of her local production heroes quickly developed into obsessively making beats in Fruity Loops for a handful of local MCs bubbling up in Harrow, the North West London borough she grew up in. Undeterred by those in the scene who called her beats “weird” or “different”, Shy One ploughed on carving out her own sound which eventually caught the ear of Scratcha DVA, who went on to release the Decaffeinated Love EP and her debut LP, Bedknobs and Boomkicks, on his now renowned DVA Music imprint.",
+                "city": "London",
+                "name": "Shy One",
+                "time": null
               }
             ],
             "subtitle": null
@@ -11955,7 +11961,8 @@
             "Mark Ernestus",
             "Rezzett (live)",
             "Josey Rebelle",
-            "mad miran"
+            "mad miran",
+            "Shy One"
           ],
           "name": "FREIFELD"
         },
@@ -12542,7 +12549,7 @@
       "date_iso": "2027-02-06",
       "date_label": "Sat.06.02.27",
       "detail": {
-        "description": "Admission 40 €",
+        "description": "Freifeld:\nAll four DJs return to Freifeld for a night all about\nUK music rooted in sound system culture\n.\n\nCalibre returns to Open Ground and his favourite sound-system to play two sets showcasing the full spectrum of his sounds for a total of 4 hours. For the first 2 hour set Calibre will be exploring the worlds of\nambient\nand\nsub\nfrequencies\n, with the second 2 hour set focused on\nhis own productions flowing from 140bpm to 170bpm\n.\n\nAlongside him, Klaus came up at Plastic People and now runs Tanum Sound System, moving from roots through\njungle\nand\ngarage to dub-heavy sub pressure\n.\nShy FX has been a pillar of British club culture since \"Original Nuttah\",\nfusing jungle, drum & bass, reggae and dancehall\n.\nTasha bridges\nUK bass\nand\nBerlin–Detroit techno\nwith upfront cuts, old gems and detours into jungle.\n\nAnnex:\nTwo Berlin selectors: Appleblim moves from\ndub\nand\ntechno\nto\njungle\nand\nambient\nacross 35 years of records. Elke brings\nelectro\n,\nrollers and stone-cold drumfunk\n.\n\nAdmission 40 €",
         "floors": [
           {
             "name": "FREIFELD",
@@ -12769,5 +12776,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-05"
     }
   ],
-  "scraped_at": "2026-12-10T22:54:51+00:00"
+  "scraped_at": "2026-12-11T15:14:54+00:00"
 }
