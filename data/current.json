@@ -11611,25 +11611,25 @@
                 "bio": "As the youngest of 5 children, Heiko Laux was always the rebel in the family challenging norms even in his youth. To this day his stimulating approach to electronic music has showcased his ability to flutter between genres with various aliases, projects and sounds. Founded in 1994 by Heiko Laux, Kanzleramt was Germany’s premier techno label releasing some of the freshest sounds of that time. 20 years later the label is still continuously testing boundaries in contemporary techno, breaching the gaps between techno, trance and minimal.\n\nSince the release of Heiko’s last album on Kanzleramt in 2006 he has explored different sonic landscapes ranging from classic techno sounds to deep techno by releasing on various labels. His work on Truesoul, Figure and Soma all feature collaborations with Amsterdam-based producer Steve Rachmad.\n\nFor Heiko Laux inspiration can spring up from any source. Once in the moment there is no going back, only moving forward and only creation.\n\nHeiko has been requested all around the world, from Los Angeles to Sweden to Tokyo, to represent and showcase his labels works.\n\nWith no interest in remaking albums or dwelling on the past, Heiko is constantly moving forward, finding new inspiration. Motivated by his undoubted passion, he will continue to produce music to fill the void in contemporary techno.",
                 "city": "Berlin",
                 "name": "Heiko Laux",
-                "time": null
+                "time": "22:00"
               },
               {
                 "bio": "For Newa, when DJing, the emotional guidance she uses to locate the structure of her set is key. She builds something that has all the ingredients of classic techno and at the same time perfectly mirrors its present sound. She explores the low-level end of the bass-spectrum as well as cunningly introducing squelchy acid together with intense melodies.\nNewa’s techno is direct with an intense presence, yet never forceful or intrusive.\n\nWhen it comes to Newa’s own productions it is a direct transition from her sound as a DJ; she represents a nuanced artist, building her musical presence on technical skill and honest feelings. Her authenticity extends into the studio.\nWhat you discover when listening to her work is a producer who expertly manages to measure all elements; deep bass lines and sunken melodies coexist in harmony. Whether the end result is techno or an experimental ambient piece, she manages to create music resonating with depth and reflection.",
                 "city": "Tbilisi",
                 "name": "Newa",
-                "time": null
+                "time": "01:00"
               },
               {
                 "bio": "Being one of the most in-demand Techno DJs of our times, Ben Klock needs little intro- duction. His name has been closely associated with Berlin’s legendary club Berghain since 2005. His monthly residency has formed the backdrop to his international success, providing an invaluable platform for his ability to create a room rather than just play to it.",
                 "city": "Berlin",
                 "name": "Ben Klock",
-                "time": null
+                "time": "04:00"
               },
               {
                 "bio": "Electronic dance music and beyond Nuno Costa began his ventures into electronic music in 2008 with his Sinner moniker, and with it he created Warface, a local crew and promoter focused on dubstep, drum ’n’ bass, and UK garage.In 2013 he kickstarted his new project, VIL, focusing mainly on techno. VIL’s refined taste and set building ability has already earned him a place at some of the best clubs in the country and is a regular presence at many of the country’s festivals as well.\n\nFast forward to 2018, where alongside Portuguese artists Temudo and menosdois, he creates Hayes, a collective focused on showcasing the distinct output of its artists through vinyl and digital releases. Already counting with several vinyl releases since its inception and garnering support by some of the biggest name in the scene, Hayes turns out to be one the most promising labels to rise during the pandemic.",
                 "city": "Lisbon",
                 "name": "VIL",
-                "time": null
+                "time": "07:00"
               }
             ],
             "subtitle": "20 Years of Klockworks at Open Ground"
@@ -11641,25 +11641,25 @@
                 "bio": "DJ Brom aka FRANCE ’98 is a musician, DJ and graphic artist based in Cologne. As a co-founder of SPA Recordings he shaped their sonic identity right from the 2019 debut release 'safe needing attention'.\n\nSince more than a decade DJ Brom hosts regular shows on renowed platforms such as NTS or Kiosk Radio.\nTouring through Germany & Europe, DJ Brom is known for immersive sets that seamlessly bridge avant-garde electronic music with rich, globally sourced rhythms.",
                 "city": "Cologne",
                 "name": "DJ Brom",
-                "time": null
+                "time": "22:00"
               },
               {
                 "bio": "Emma dj is a Finnish-born Paris based sound artist and dj with a rapidly growing catalogue of releases as well as impromptu SoundCloud mixtapes which gained early support from the likes of Radiohead frontman Thom Yorke, Virgil Abhol and Travis Scott amongst others. Forging an aesthetic of his own combining experimental electronics, dance and trap, his productions display a clear penchant for harder, grittier and ever indescribable sounds translating directly into his dj sets. His music collaborations go from Biennale installation scoring for Pol Taburet to producing rappers like Jeune Morty while collaborating with electronic artists like Rainy Miller, VTSS and Europa leaving a wide gap of sound explorations for everything in between.",
                 "city": "Paris",
                 "name": "Emma dj",
-                "time": null
+                "time": "00:30"
               },
               {
                 "bio": "KAVARI is a British artist, DJ, and clothing designer currently based in Scotland. Renowned for her innovative productions, transgressive art, and live performances that fuse industrial, ambient, club, and noise music.",
                 "city": null,
                 "name": "KAVARI",
-                "time": null
+                "time": "02:30"
               },
               {
                 "bio": "Gretchen's sets chronicle experimental industrial desires, tread noisy distorted precipices, and charge unabashedly through fractured backdoors. They are wrested from pain thresholds; Gretchen's dramaturgy shatters on dark bass escapades, ultimately leaving the club abandoned. Oscillating between low-end industrial dub, sharply textured soundscapes, and post club deconstructions, Gretchen's sound is dedicated to the manifold rhythms of unrelenting transgression.",
                 "city": "Vienna",
                 "name": "Gretchen",
-                "time": null
+                "time": "04:30"
               }
             ],
             "subtitle": "Three Skies at Open Ground"
@@ -12629,6 +12629,167 @@
       "url": "https://www.openground.club/en/schedule/2027-02-06"
     },
     {
+      "category": "Clubnight",
+      "date_iso": "2027-02-13",
+      "date_label": "Sat.13.02.27",
+      "detail": {
+        "description": "Admission 25 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Using the structures of music as mediums in her multi-media universe, Juliana Huxtable is a DJ and musician singular in her approach. Where her visual art and poetry navigate the complexification of desire in a life increasingly mediated by technology, her music utilizes the sounds of technology itself to construct parallel realities to be inhabited and embodied in rhythm and harmonic tableaux.\n\nHer sets skillfully deploy the notion of sampling and re-blogging as DJ strategies, ecstatically mixing an array of influences that frolic at the boundary of genre-intuition and experimentation. At once an assertion of freedom and an ode to the evolutionary structure of electronic music subcultures, she aspires to the sublime in what can often only be described as witchcraft behind the decks; seance from the stage.",
+                "city": "New York",
+                "name": "J​uliana Huxtable",
+                "time": null
+              },
+              {
+                "bio": "DVS1’s status as one of the world’s most revered DJs and prominent voices in the preservation of true club culture is built upon an all-encompassing love of music, deep respect for his craft, and experiences in the ‘90s midwest rave scene. With over 25 years of experience, his sets, powerful and high-energy affairs, honor these roots while evidencing a versatility, sensitivity, and understanding for making people dance that comes only with years of commitment in pushing the boundaries of sound at the most renowned clubbing institutions. Whether he’s spinning a rare house set or racing, straight techno to pitch black rooms, the DVS1 experience is unforgettable. Known for addressing issues within the electronic music scene, DVS1 launched Aslice in 2022, a community-driven platform that encourages DJs to donate a percentage of their fees to the artists whose music they play.",
+                "city": "Minneapolis",
+                "name": "DVS1",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "Ana Selina ist eine leidenschaftliche Whacking-Tänzerin und prägt seit 2017 aktiv die Entwicklung der deutschen Whacking-Szene. In Berlin engagiert sie sich durch regelmäßige Klassen, Jams, Intensives sowie Community- und Eventarbeit für den Aufbau und die Stärkung der Szene.\n\nSie ist Mitgründerin des gemeinnützigen Vereins to the floor e.V., Co-Organisatorin des jährlichen Whacking Festivals 4 to the floor sowie Mitinitiatorin des House- und Whacking-Festivals Jack & Pose. Mit 18 Jahren Bühnenerfahrung und über 1.000 Stunden Unterrichtserfahrung organisiert sie Jams und Battles und ist international als Jurorin und Lehrerin tätig.\n\n“For me, Whacking means community, authenticity, and radical self-expression. It teaches us life: to embrace our emotions and to show up—for ourselves and others.”",
+                "city": "Berlin",
+                "name": "Ana Selina",
+                "time": null
+              },
+              {
+                "bio": "Robin Flux is a Berlin-based DJ/producer, dancer, educator, and curator whose practice spans club and dance cultures across Europe, the US, and Asia. His multidisciplinary voice has been shaped by years of going to the source—from NYC, Chicago, and Detroit to extensive touring across Japan, Korea, and Southeast Asia—learning directly from key figures and local communities, and performing on storied dance floors along the way. A mentee of the “Godmother of House,” Stacey “Hotwaxx” Hale, he further deepened his practice at Underground Music Academy in Detroit.\nAs a DJ, he crafts sets informed by his background as a dancer: playful and daring, shifting in rhythm and pace across genres, deeply rooted in queer lineages of dance and club culture. An active member of the ballroom, whacking, and house dance scenes, he draws on years of shared practice to give dancers’ movements and stories space at the center of the night, where they are lived rather than referenced.",
+                "city": "Berlin",
+                "name": "Robin Flux",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "…",
+                "time": null
+              }
+            ],
+            "subtitle": "Love is the message at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "J​uliana Huxtable",
+            "DVS1"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "Ana Selina",
+            "Robin Flux",
+            "…"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-02-13",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/c6d0cd1c-1145-4c1d-99ac-a7841244f3c5/tickets"
+      },
+      "time": "22:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-02-13"
+    },
+    {
+      "category": "Clubnight",
+      "date_iso": "2027-02-20",
+      "date_label": "Sat.20.02.27",
+      "detail": {
+        "description": "Annex: YAYA loves a good distraction…\n\nBasslines, open tabs, bad decisions, beautiful people, half-finished conversations, dancefloor crushes and the feeling that the night is still young, even when the sun comes up.\n\nCome dance.\nCome learn something.\nCome disappear for a few hours and return with a completely new perspective.\n\nWe're OBSESSED\n\nwith sound systems, side quests, collective energy, flirting, oversharing and everything that happens after \"just one more track”\n\nWe LOVE\nthe moments when strangers become friends, friends become collaborators and random convos accidentally turn into plans\n\nThe track that changes your mood.\n\nThe person you didn't expect to meet.\nThat one deep talk that keeps following you long after the festival is over.\n\nCome sweaty.\nCome overdressed\nCome heartbroken.\nCome curious.\n\nWe'll take care of the rest.\n\nXOXO,\nYAYA\n\nAdmission 20 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Making waves now for over 2 decades, SP:MC has cemented himself as one of the most respected & busiest MCs on the circuit. Versatility & quality control are guaranteed when SP’s in the building. He cites MCs GQ, Dynamite & Conrad as early influences. SP was crowned ‘Best MC’ at the D&BArena Awards in 2011.",
+                "city": "London",
+                "name": "SP:MC (DJ Set)",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "Carré",
+                "time": null
+              },
+              {
+                "bio": "Introspekt is a contemporary club icon, afrofuturist, producer, DJ, sensual provocateur, roots of dubstep recontextualiser, who recently released on T4T LUV NRG and her first album ('Moving The Center') on foundational UK dubstep label, Tempa. Inspired by Baltimore club, Croydon dubstep, the Paradise Garage's heritage of Afro-Latin rhythms, she conjures up her own sense of space and time, through cycles of rhythm. Her approach to composition and DJ sets is about reimagining the past and also creating a diﬀerent trajectories of futurity.",
+                "city": "Los Angeles",
+                "name": "Introspekt",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "Youngsta",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "Horsepower Productions",
+                "time": null
+              }
+            ],
+            "subtitle": "Tempa at Open Ground"
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": null,
+                "city": null,
+                "name": "...",
+                "time": null
+              }
+            ],
+            "subtitle": "YAYAcrew at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "SP:MC (DJ Set)",
+            "Carré",
+            "Introspekt",
+            "Youngsta",
+            "Horsepower Productions"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "..."
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-02-20",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/9811089a-8d10-41e8-9368-80ce4b6b3c12/tickets"
+      },
+      "time": "22:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-02-20"
+    },
+    {
       "category": "Special Event",
       "date_iso": "2027-02-26",
       "date_label": "Fri.26.02.27",
@@ -12720,6 +12881,90 @@
       "url": "https://www.openground.club/en/schedule/2027-02-26"
     },
     {
+      "category": "Extended Clubnight",
+      "date_iso": "2027-02-27",
+      "date_label": "Sat.27.02.27",
+      "detail": {
+        "description": "Echidna strives to carve out spaces for musical expressions which challenge familiar forms, motivated by an unwavering desire to bring attention to the unnoticed. Echidna channels deep bass, sharp rhythms, and music that refuses to quiet down. Echidna is not designed to comfort - we provoke collision and transgression to compose an ode to the unknown. For their sixth club event, Echidna returns to Open Ground with guests who indulge in a kaleidoscope of abrasive sound: serving low-end industrial dub, noise, leftfield bass, and global club deconstructions.",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": null,
+                "city": null,
+                "name": "...",
+                "time": null
+              }
+            ],
+            "subtitle": "Hessle Audio 20 at Open Ground"
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "Miserere Mei originated as a side project of Wuppertal raised and Vienna based artist Ungemach to condense his passion for the remote sides of electronic music into an appropriate shape. With crooked soundscapes and merciless cascades, Miserere Mei traverses borrowings from industrial, noise, UK bass and deconstructed club, without ever being firmly placed in one of these genres. Despite all the brute force, the idea that gave birth to this project is never lost sight of: Joy. As vicious as its expression may be.",
+                "city": "Vienna",
+                "name": "Miserere Mei (live)",
+                "time": null
+              },
+              {
+                "bio": "Moving between deconstructed club, global bass and SWANA-rooted sounds, STI ZOI approaches DJing as a space for constant reinvention. Drawing on a wide-ranging musical palette, she weaves unexpected rhythms, contrasting moods and fragmented sounds into sets that play with the tension between irony and intensity.",
+                "city": "Düsseldorf",
+                "name": "STI ZOI",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "moth.sanctuary",
+                "time": null
+              },
+              {
+                "bio": "Tufi is Nicolas Castelli's electronic music project. Born in Buenos Aires and based in Berlin, he works as a DJ, producer, and sound designer/audio engineer. Shaped by a background in hardcore, punk and heavy metal, his sound moves through experimental, non-linear territory, carrying traces of South American percussion and folklore beneath the surface as an ongoing exploration of identity, politics, and spirituality.",
+                "city": "Berlin",
+                "name": "Tufi",
+                "time": null
+              },
+              {
+                "bio": "Gretchen's sets chronicle experimental industrial desires, tread noisy distorted precipices, and charge unabashedly through fractured backdoors. They are wrested from pain thresholds; Gretchen's dramaturgy shatters on dark bass escapades, ultimately leaving the club abandoned. Oscillating between low-end industrial dub, sharply textured soundscapes, and post club deconstructions, Gretchen's sound is dedicated to the manifold rhythms of unrelenting transgression.",
+                "city": "Vienna",
+                "name": "Gretchen",
+                "time": null
+              }
+            ],
+            "subtitle": "Echidna at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "..."
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "Miserere Mei (live)",
+            "STI ZOI",
+            "moth.sanctuary",
+            "Tufi",
+            "Gretchen"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-02-27",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/219237a2-03cc-4bad-ae50-1ad0a90b8d64/tickets"
+      },
+      "time": "20:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-02-27"
+    },
+    {
       "category": "Special Event",
       "date_iso": "2027-03-05",
       "date_label": "Fri.05.03.27",
@@ -12742,9 +12987,21 @@
             "name": "ANNEX",
             "slots": [
               {
-                "bio": null,
-                "city": null,
-                "name": "...",
+                "bio": "Piccell is a DJ, producer, and the founder of Barulho, a collective pushing Afro-electronic music and local club culture in Germany. His sound blends AfroTech, Gqom, Kuduro, and Hardgroove, fueled by live elements and his signature MPC. With deep roots in Angola and Germany, Piccell’s sets and productions reflect a unique cultural fusion. Through Barulho, he’s building a label and creating spaces for artists and audiences to connect, while redefining what the local scene can be.",
+                "city": "Dortmund",
+                "name": "Piccell",
+                "time": null
+              },
+              {
+                "bio": "Berlin born and raised club DJ & mother of legendary femme forward international club night Hoe__mies\n\nMeg10 moves like someone who understands clubs as cultural pressure points and playgrounds for self-expression. Rooted in hip-hop and reggaeton, and sharpened by years inside Europe’s more uncompromising dance floors, the Berlin-based DJ has spent the last nine years shaping a sound that sits somewhere between politics and pleasure: bass-heavy, polyrhythmic, and unapologetically femme.",
+                "city": "Berlin",
+                "name": "Meg10",
+                "time": null
+              },
+              {
+                "bio": "Frau Beji brings a unique blend of North African roots and Afro-electronic music to the stage. Living and working in Dortmund as a DJ, Frau Beji aims to take her audience on a journey, conveying emotions and inspiring healing through her music.Deeply connected to Afro-electronic music, Frau Beji enjoys genres such as Afrohouse, Afrotech, and Melodic -House & Techno. Her sets are not only known for their musical diversity, but also for their spiritual atmosphere. Frau Beji aims to create a sense of connection and community through her music, providing an unforgettable experience.\n\nHer North African heritage plays an important role in her music. By combining her roots with modern sounds, she creates a unique musical vision. Through her music, she aims to build bridges between cultures and bring people together.\n\nWe are excited for more performances by Frau Beji and look forward her building a unique musical vision. Through her music, she creates an atmosphere that takes us on a journey and provides us with an unforgettable experience.",
+                "city": "Dortmund",
+                "name": "Frau Beji",
                 "time": null
               }
             ],
@@ -12761,7 +13018,9 @@
         },
         {
           "artists": [
-            "..."
+            "Piccell",
+            "Meg10",
+            "Frau Beji"
           ],
           "name": "ANNEX"
         }
@@ -12774,7 +13033,259 @@
       "time": "22:00–06:00",
       "title": null,
       "url": "https://www.openground.club/en/schedule/2027-03-05"
+    },
+    {
+      "category": "Extended Clubnight",
+      "date_iso": "2027-03-06",
+      "date_label": "Sat.06.03.27",
+      "detail": {
+        "description": "Admission 40 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Influenced by early Detroit techno and Berlin dub techno, drum'n'bass and IDM, the Berghain resident likes to break the frame as a producer & DJ. Coupled with fast and razor-sharp multi-deck mixing, he continues to develop his DJ sets with forward thrust and pursues the goal of a unity-creating experience on the floor. His productions and sets are united by a constant lookout for groove, flow, reduction and repetition and follow the urge to surrender oneself solely to the music.",
+                "city": "Berlin",
+                "name": "Fadi Mohem",
+                "time": null
+              },
+              {
+                "bio": "Oscar Mulero's DJ career has been as prolific and long lasting as the evolution of dance music. As a key figure in its development, Oscar has always absorbed new trends and kept his finger on the pulse of electronic dance music, from the end of the 80’s right up to the present day. It is impossible to understand his genius without taking into account the tireless work he has carried out behind the decks for over two decades. Production-wise he's been releasing records since the late 90’s, with countless 12\" vinyls and several studio albums, as well as many remixes for the best players in the scene.",
+                "city": null,
+                "name": "Oscar Mulero",
+                "time": null
+              },
+              {
+                "bio": "DJ Pete earned similar respect behind the decks, combining highly individual yet refined mixing skills with both his vast encyclopedic knowledge of Techno history and an unquenchable thirst for new sounds that carry the potential to push all boundaries. Beyond that his energetic sets also incorporate elements of pure Techno, the Hard Wax tradition and powerful House tracks. His seemingly unlimited scope is informed by frequent Dynamic Tension nights at Tresor in the late 90s with Surgeon and his residency at Berghain since its opening, as well as countless successful gigs at the most crucial nights of the scene's international circuit. He is also known to merge Techno with Dubstep and selecting Reggae, particularly while working the mighty Killasan sound system as core DJ member of the seminal Wax Treatment events.\n\nDJ Pete's lauded signature style also benefits from his numerous experiences as part of the cherished live acts TR-101 (an improvisational live act in collaboration with Sleeparchive), Scion (either with or without vocalist Paul St. Hilaire), and gigs with many other likeminded DJ innovators. A typical DJ Pete. performance is always delivering an array of programming, sequencing, layering and live effects that goes well beyond a mere presentation of tracks. True to Techno's original claim, innovations in sound and technology are intuitively employed to achieve a floor sensation that manages to involve the crowd on as many levels as possible.",
+                "city": "Berlin",
+                "name": "DJ Pete",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "jass:minute is an activist, DJ and cultural organizer based in Berlin.\n\nHer community work led her to co-found MUCHA, a collective and DIY club dedicated to sociocultural programming. She is also part of Back2Bledi, where she brings her passion for musical exchange to her work in event curation, production and public relations.\n\nComing from the Drum & Bass scene, she has always been deeply rooted in grassroots and DIY culture. Today, her sets move through dubstep, drill, bass and sounds from across the Global South- carrying fragments of diasporic memory, resistance and cultural exchange onto the dancefloor while staying connected to the communities and values that shaped her.",
+                "city": "Berlin",
+                "name": "jass:minute",
+                "time": null
+              },
+              {
+                "bio": "Manami is shifting gears, cranking up the low-end while steadfast in progressive eclecticism, unmatched dancefloor energy and community values to offer her most honest artistic expression yet through her productions, DJ and hybrid live sets.\nHaving made a significant splash in Bristol and London over the past decade via a fierce reputation behind the decks, Manami now sets her sights on the next. Her forthcoming label and productions exhibit a sonic realignment, inspired by a revelatory introspection that has led to a liberatory opportunity of inner growth. It’s helped distill the next phase of her musical voice with a striking clarity; a sound fusing breakbeat and 140 bpm stylings, often edging into jungle and footwork territories, all doused in prog sensibilities that many will be familiar with from previous\nproductions, or if fortunate enough to witness one of her celebrated DJ or hybrid live sets. It further defines her trajectory, and enhances an-already singular path for her within dance music.",
+                "city": null,
+                "name": "Manami",
+                "time": null
+              },
+              {
+                "bio": "Born in France to English parents, Beatrice M. creates a signature blend of syncopated UK-genres (mainly dubstep), with trancy technoïd groovers, and balances old school elements with crisp and contemporary sound design. The Bait label head aims to push and merge these same sonics through their imprint, which results in an output of snare heavy bass music and immersive psychedelic techno.\n\nFounder of Berlin based crew Femme Bass Mafia - Dangermami is a pivotal part of Berlin’s new generation of artists and crews, helping shape the rising selectors of the city's bass scene and catering to her community of femme DJs. As both a DJ and producer, she is known for her love of extensive 140-170 mixing explorations, elevating energies with her trippy sounds & rhythmic twists in every set, playfully fusing classic UK sounds to modern bass music, blending dubstep, drum and bass, or footwork.\n\nThe past years have seen the bass angel go global, blessing booths across the world from Europe to Asia, freshly coming off the back of an India tour. Not only gigs at Horst, Outlook or CTM Festival & clubs around Europe like Open Ground, fabric, La Station, De School or Berghain’s Saule, but also both of her residencies at Refuge Worldwide & RSO Berlin with her FBM crew have served to establish herself as one to watch.",
+                "city": "Paris / Berlin",
+                "name": "Beatrice M. b2b Dangermami",
+                "time": null
+              },
+              {
+                "bio": "Boss woman behind POLAAR label, Flore is an essential artist on the french electronic music scene. Pionner in the leftfield bass music field, she has just released a second album RITUALS, acclaimed on BBC radio 1 & 6, Mixmag, Tsugi and Trax Magazine...",
+                "city": null,
+                "name": "Flore",
+                "time": null
+              }
+            ],
+            "subtitle": "Femme Bass Mafia at Open Ground"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Fadi Mohem",
+            "Oscar Mulero",
+            "DJ Pete"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "jass:minute",
+            "Manami",
+            "Beatrice M. b2b Dangermami",
+            "Flore"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-03-06",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/db6922aa-3693-4045-a02a-fd270ff1ef12/tickets"
+      },
+      "time": "22:00–10:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-03-06"
+    },
+    {
+      "category": "Clubnight",
+      "date_iso": "2027-03-13",
+      "date_label": "Sat.13.03.27",
+      "detail": {
+        "description": "Admission 25 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Immersed in music from a young age, Suze Ijó's path inevitably led her into the world of song and dance. The Rotterdam native found herself drawn to dancing and collecting records; a passion that notched up a level after she became a First Floor member.\n\nA communal hub that used to exist in her home city, the space was designed for music lovers to come together to play, listen and talk, as well as collaborate on private events that are influenced by David Mancuso's infamous Loft parties.\n\nThat Loft manifesto feeds into the sounds in her own DJ sets too, whether in the booth or on the waves. From infectious Chicago house to uplifting 80s cuts and warm, soulful grooves; the mood transports you back to the heydays where dance floors were becoming spaces for freedom, self-expression and connection. It's music to bring people together, music to get you moving, and music to lose yourself in.\n\nNow a globe-trotting DJ, Ijó has brought her unique sound to venues such as Nowadays, Smartbar, and Spot Lite Detroit in North America. In Asia, she has graced the stages of the Wonderfruit Festival in Thailand and Potato Head in Bali. Her music resonates in prestigious European venues like Panorama Bar, De School, Lux Fragíl, Kaiku, and at Dekmantel Festival, where she frequently performs.\n\nDespite a hectic schedule, Ijó's club sets are marked by intentionality and focus, creating a unique atmosphere for each space and night. To her, \"House\" is a feeling, an ambience, not just a BPM range. Her approach transforms club nights into collective, bodily, and spiritual experiences crafted by everyone involved.\n\nIjó is also frequently sought after for her curatorial skills, recently curating stages at Dekmantel Festival (Connects Stage), Wilde Weide Festival, and producing podcasts for United Identities. While her live performances are highly anticipated, Ijó also shares her musical journey through numerous radio shows on NTS, The Lot Radio, and the Dekmantel Podcast series, allowing listeners to experience her distinctive style anytime. Words by Jamila Woodley & Rosie Cain.",
+                "city": "Rotterdam",
+                "name": "Suze Ijó",
+                "time": null
+              },
+              {
+                "bio": "When other children were playing combat with G.I. Joe action figures in the early 80’s, Detroit native Marcellus “Malik” Pittman was playing his radio at maximum volume, listening to the sounds of “the Wizzard” and the “Electrifying Mojo”, in addition to the jazz outputs of Rosetta Hines.\nMalik began his DJ pursuits for college parties, wedding receptions, “old school parties” in the early 90’s. In 1993, Malik released his initial work of production with local Hip-Hop collective “Home Grown”.\nShortly thereafter, he released “Essential Selections, Vol. 1” on the Sound Signature label, headed by Theo Parrish. In 1998, Malik forged a working relationship with Rick Wilhite, Theo Parrish and Kenny “Moodymann” Dixon, collectively known as the 3 Chairs. As production artists and selectors, they have helped to define an integral part of the Detroit sound.Malik’s sound has been around the Detroit and surrounding areas, as well as internationally, spanning Canada, the UK, Germany, Japan and Paris.\n​His dedication to production ushered the discontinuation of his latest residency with Northern Lights in Detroit. Malik is currently heading his own label, Unirhythm, which will release his upcoming projects.",
+                "city": null,
+                "name": "Marcellus Pittman",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "As a producer, Marcus has been closely linked with Dixon and Âme’s Innervisions label and their unique brand of emotive club music for the entirety of his career. Friendship and a genuine interest in human interaction continue to inform all of his creative efforts. Those principles have led to collaborations with Peter Pardeike, Osunlade, Prins Thomas, Âme's Frank Wiedemann, Daniel Bortz, Mr. White (of Larry Heard fame) and UK singer/songwriter Fink.\n\nWhether it’s original material or remixes for The xx, Tevo Howard & Tracy Thorne, UR’s Gerald Mitchell and labels like DFA or Running Back, Marcus’ tracks run the gamut from\ndancefloor-ready jams to the expansive ambience of Vermont, his production duo with Danilo Plessow (Motor City Drum Ensemble) that has brought forth two acclaimed LPs on Cologne institution Kompakt Records.\n\nHis latest release with Innervisions, „Broad Horizons“ not only showcases his connection with\nhouse music, it also hints at his love of dub and reggae. This open minded approach to music is\nwhat makes Marcus Worgull succeed as a DJ who can perfectly read his audience, without losing\nhis instinct for deep haunting grooves that feed his soul.\nIn 2020 Marcus started his own label Chorus Records with releases by Frank Wiedemann, Imperieux a.o..",
+                "city": "Cologne",
+                "name": "Marcus Worgull",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": "Berlin",
+                "name": "Recondite (live)",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "Suze Ijó",
+            "Marcellus Pittman"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "Marcus Worgull",
+            "Recondite (live)"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-03-13",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/75cc576a-6358-4b12-be21-7d73ef54b04f/tickets"
+      },
+      "time": "22:00–06:00",
+      "title": null,
+      "url": "https://www.openground.club/en/schedule/2027-03-13"
+    },
+    {
+      "category": "Extended Clubnight",
+      "date_iso": "2027-03-20",
+      "date_label": "Sat.20.03.27",
+      "detail": {
+        "description": "Admission 30 €",
+        "floors": [
+          {
+            "name": "FREIFELD",
+            "slots": [
+              {
+                "bio": "Rooted in DIY culture and driven by a deep sensitivity for sound, 50PHIE has played a key role in shaping the club szene in Leipzig (and beyond) – through her involvement with G-Edit, the now closed (in)famous Institut für Zukunft to co-curating Nachti Festival (formerly Nachtdigital). In her temporary home of Hamburg, she continues to stay close to the music through her work at local record store remoto rec., where she also co-hosts the flinta-focused event series FR.\n\nHer DJ sets reflect the full range of her collection, built up over many years – deep and dubby at times, driving and hypnotic at others, but always intentional and intuitively selected. Whether it’s vinyl or digital – she plays what‘s right, not what’s expected.",
+                "city": "Hamburg",
+                "name": "50PHIE",
+                "time": null
+              },
+              {
+                "bio": "There’s an ineffable feeling that one has after a Jesse G set, often evidenced by an upward turning of a lip corner, a child-like sense of discovering something new, or a renewed understanding of the word “fun.” Proficient at working a crowd, Jesse G wants you to feel whatever you want to feel during her sets, as long as it’s something.\n\nKnown for her energetic, genre-spanning sets that surprise and delight crowds, the Berlin-based Techno DJ’s big sound is a playful wide range medley of deep, metallic and trippy to groovy, jacking, percussive sounding Techno with diverse rhythms and UK bass influence. Growing up in Wiesbaden, Germany as a child of Filipino and Sicilian immigrants, Jesse found music to be a lingua franca that connected her with her surroundings.\n\nHer early introduction to music was through R&B, Italo Pop, and Rap and her deep curiosity and engagement with music in all its forms still guides her today. Describing DJing in her words as „a way to express how she hears the world“, her exhilarating sets borrow from a diverse range of sonic spaces and one can often detect influences from different genres such as bass music, breakbeat, house, drum & bass and dancehall alongside her meticulous and expansive feel for varied techno grooves and rhythms. Her distinctive sound is also informed by an encyclopedic understanding of electronic music and her craft honed over her nearly six years as an integral member of the staff at the hallowed Berlin record store, Hard Wax. In addition to having held down residencies at RSO Berlin and Tresor, she has brought her sound to venues such as Berghain, De School, Open Ground, and Blitz Club; and graced festivals including ADE Het Weekend, Nous'Klaer and Nachtiville.",
+                "city": "Berlin",
+                "name": "Jesse G",
+                "time": null
+              },
+              {
+                "bio": null,
+                "city": null,
+                "name": "Luke Slater",
+                "time": null
+              },
+              {
+                "bio": "Berlin-based DJ and radio host Elke radiates high energy – whether through playful electro, garage, and jungle or via percussive techno, bassy rollers, and stone-cold drumfunk.",
+                "city": "Berlin",
+                "name": "Elke",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          },
+          {
+            "name": "ANNEX",
+            "slots": [
+              {
+                "bio": "A household name within Cologne's shimmering scene, Sedaction thrives in the art of contrast - familiar yet unpredictable, fluid yet precise. Her sets are a pulse-driven exploration, where rhythms converse, collide, and dissolve into something entirely new. Moving seamlessly from downtempo subtlety to high-energy urgency, she crafts a dynamic push and pull, layering rolling percussions that sway hips before propelling bodies into unstoppable motion.\n\nAs a resident of Club Heart Broken and a member of E.P.I.Q., she is part of a movement that reshapes dancefloor narratives, weaving momentum into hypnotic flow. When sound becomes sensation, when dissonance finds harmony - you know you're deep in Sedaction's world.",
+                "city": "Cologne",
+                "name": "Sedaction",
+                "time": null
+              },
+              {
+                "bio": "DJ, producer and HAMAM Nights host, Sedef Adasï has built her reputation not only on being one of Germany's best selectors in electronic club music, but also on staying true to building and fostering local communities. One of Augsburg's 300k citizens, the daughter to Turkish-Albanian parents has long prioritised the concept of staying true to ones home. Herself, sticking to her South German home town in favour of migrating to the big city.\nSince HAMAM Nights launched in 2017, Sedef Adasï has hosted a range of respected nightlife professionals to City Club, Augsburg. While this a gave her a space to support regional structures, she proceeded to tour the HAMAM mindset of inclusivity and hospitality around the globe. While interculturality, diversity and regionality are key factors in Sedef's practice, continuity is another idea that she's applied both to herself as well as her artistic bonds. Besides City Club, she holds a longstanding residency at Munich's BLITZ club, and she's now a resident at Berlin’s Panorama Bar.\n​Musically, Sedef Adasï remains undefined. She internalised a passionate love for music ever since coming of age, both behind the decks and on the dancefloor. A decade on, Sedef Adasï has developed her own sonic DNA. Spontaneously yet with ease drawing from proto-disco, techno, acid, house breaks and 80s/90s pop music both in her DJ sets and her studio productions. Through combining multi-faceted sound niches, at times very fast and energetically, her selections remain ever-united.",
+                "city": null,
+                "name": "Sedef Adasï",
+                "time": null
+              },
+              {
+                "bio": "Lara Fein is a passionate DJ whose musical roots run deep, shaped by growing up in a family of music enthusiasts & musicians. A dedicated digger, she draws inspiration from Japanese library music, German proto-electronic sounds, and the many shades of jazz. On the dancefloor, Lara channels her love for ecstatic, uplifting energy: her house-driven sets blend warmth, groove, and sharp technoid accents, guiding listeners through the past, present, and future of electronic music.",
+                "city": "Berlin",
+                "name": "Lara Fein",
+                "time": null
+              }
+            ],
+            "subtitle": null
+          }
+        ]
+      },
+      "floors": [
+        {
+          "artists": [
+            "50PHIE",
+            "Jesse G",
+            "Luke Slater",
+            "Elke"
+          ],
+          "name": "FREIFELD"
+        },
+        {
+          "artists": [
+            "Sedaction",
+            "Sedef Adasï",
+            "Lara Fein"
+          ],
+          "name": "ANNEX"
+        }
+      ],
+      "id": "2027-03-20-nachti-at-open-ground",
+      "ticket": {
+        "state": "onsale",
+        "url": "https://shop.weeztix.com/06a856fd-4d15-408e-b45d-4d90a48e148a/tickets"
+      },
+      "time": "20:00–06:00",
+      "title": "Nachti at Open Ground",
+      "url": "https://www.openground.club/en/schedule/2027-03-20-nachti-at-open-ground"
     }
   ],
-  "scraped_at": "2026-12-18T05:29:56+00:00"
+  "scraped_at": "2026-12-18T12:54:11+00:00"
 }
