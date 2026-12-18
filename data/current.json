@@ -13154,15 +13154,9 @@
             "name": "ANNEX",
             "slots": [
               {
-                "bio": "As a producer, Marcus has been closely linked with Dixon and Âme’s Innervisions label and their unique brand of emotive club music for the entirety of his career. Friendship and a genuine interest in human interaction continue to inform all of his creative efforts. Those principles have led to collaborations with Peter Pardeike, Osunlade, Prins Thomas, Âme's Frank Wiedemann, Daniel Bortz, Mr. White (of Larry Heard fame) and UK singer/songwriter Fink.\n\nWhether it’s original material or remixes for The xx, Tevo Howard & Tracy Thorne, UR’s Gerald Mitchell and labels like DFA or Running Back, Marcus’ tracks run the gamut from\ndancefloor-ready jams to the expansive ambience of Vermont, his production duo with Danilo Plessow (Motor City Drum Ensemble) that has brought forth two acclaimed LPs on Cologne institution Kompakt Records.\n\nHis latest release with Innervisions, „Broad Horizons“ not only showcases his connection with\nhouse music, it also hints at his love of dub and reggae. This open minded approach to music is\nwhat makes Marcus Worgull succeed as a DJ who can perfectly read his audience, without losing\nhis instinct for deep haunting grooves that feed his soul.\nIn 2020 Marcus started his own label Chorus Records with releases by Frank Wiedemann, Imperieux a.o..",
-                "city": "Cologne",
-                "name": "Marcus Worgull",
-                "time": null
-              },
-              {
                 "bio": null,
-                "city": "Berlin",
-                "name": "Recondite (live)",
+                "city": null,
+                "name": "...",
                 "time": null
               }
             ],
@@ -13180,8 +13174,7 @@
         },
         {
           "artists": [
-            "Marcus Worgull",
-            "Recondite (live)"
+            "..."
           ],
           "name": "ANNEX"
         }
@@ -13287,5 +13280,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-20-nachti-at-open-ground"
     }
   ],
-  "scraped_at": "2026-12-18T12:54:11+00:00"
+  "scraped_at": "2026-12-18T22:04:39+00:00"
 }
