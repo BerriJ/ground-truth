@@ -11602,7 +11602,7 @@
       "date_iso": "2026-12-19",
       "date_label": "Sat.19.12.26",
       "detail": {
-        "description": "Admission 35 €",
+        "description": "Sold out.",
         "floors": [
           {
             "name": "FREIFELD",
@@ -13280,5 +13280,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-20-nachti-at-open-ground"
     }
   ],
-  "scraped_at": "2026-12-19T05:21:01+00:00"
+  "scraped_at": "2026-12-19T12:20:18+00:00"
 }
