@@ -11773,7 +11773,7 @@
       "date_iso": "2026-12-26",
       "date_label": "Sat.26.12.26",
       "detail": {
-        "description": "In this workshop, we will take a deep dive into Open Ground's Funktion-One System, the human hearing and the room acoustics.\nExpect to hear lots of music - no prior knowledge is needed.\nHannes Volk is part of the team that designed and tuned the systems at Open Ground.\nHe is a Funktion-One support engineer, dealer and rental partner.\nSpace is limited for the talk - first come first served\n(Entry with Clubnight ticket)",
+        "description": "In this workshop, we will take a deep dive into Open Ground's Funktion-One System, the human hearing and the room acoustics.\nExpect to hear lots of music - no prior knowledge is needed.\nHannes Volk is part of the team that designed and tuned the systems at Open Ground.\nHe is a Funktion-One support engineer, dealer and rental partner.\nSpace is limited for the talk - first come first served\n(Entry with Clubnight ticket)\nDoors: 20:45\nStart: 21:00",
         "floors": []
       },
       "floors": [],
@@ -11782,7 +11782,7 @@
         "state": "free",
         "url": null
       },
-      "time": "21:00–22:00",
+      "time": "20:45–22:00",
       "title": "Bring your ears - Workshop with Hannes Volk",
       "url": "https://www.openground.club/en/schedule/2026-12-26-bring-your-ears-workshop-with-hannes-volk"
     },
@@ -12752,9 +12752,21 @@
             "name": "ANNEX",
             "slots": [
               {
+                "bio": "CHUTE (@chute.cgn) will make sure that not only your ears will guide you to the dancefloor - the place where Lina has felt most at self. Forever thankful for these moments of body and music aligned, CHUTE invites you to flow, groove, move and shake some valuable body parts to a sound fluidly manoeuvring through a selection of Deep House, Breakbeat, UK Garage, Global Bass and experimental Polyrhythms - at times queer-feminist vocals sprinkled on top. CHUTE owns a playful approach to the art of mixing and aims for an empowering, energetic, if you need emotionally enthralling experience. Bring IT to the floor and take with you whatever you need.",
+                "city": "Cologne",
+                "name": "Chute",
+                "time": null
+              },
+              {
+                "bio": "Drawing from her classical guitar training and eclectic musical influences spanning RnB, HipHop, and Rock, Gîn seamlessly merges genres in her sets and productions. Her sonic palette knows no bounds, encompassing Bass, South American Techno, Jungle, Moombahton, HipHop, Classical, Deconstructed Club, Grime, Industrial, and Kurdish Pop.",
+                "city": "Wuppertal",
+                "name": "Gîn Balî",
+                "time": null
+              },
+              {
                 "bio": null,
                 "city": null,
-                "name": "...",
+                "name": "Rafush",
                 "time": null
               }
             ],
@@ -12775,7 +12787,9 @@
         },
         {
           "artists": [
-            "..."
+            "Chute",
+            "Gîn Balî",
+            "Rafush"
           ],
           "name": "ANNEX"
         }
@@ -12794,7 +12808,7 @@
       "date_iso": "2027-02-26",
       "date_label": "Fri.26.02.27",
       "detail": {
-        "description": "Freifeld:\n\nAvalon Emerson leads a Friday special with an extended set. She builds her sets with real precision, looping, re-cutting and layering tracks live.\nTechno\n,\nhouse\n,\nbreaks\nand\nelectro\nmeet\n'90s rave classics\nand unexpected\npop edits\n, often in the same stretch, and it's that mix of rigour and sheer joy that makes her long sets so hard to walk away from.\n\nAlongside her, Brenda moves through\ndembow\n,\ncumbia\n,\ngqom\nand\nbass music\n, while Nullmeridian shapes the night with\ngarage\n,\ndubstep\n,\nBaltimore club\n,\nelectro\nand everything in between.\n\nAdmission 25 €",
+        "description": "Freifeld:\n\nAvalon Emerson leads a Friday special with an extended set. She builds her sets with real precision, looping, re-cutting and layering tracks live.\nTechno\n,\nhouse\n,\nbreaks\nand\nelectro\nmeet\n'90s rave classics\nand unexpected\npop edits\n, often in the same stretch, and it's that mix of rigour and sheer joy that makes her long sets so hard to walk away from.\n\nAlongside her, Brenda moves through\ndembow\n,\ncumbia\n,\ngqom\nand\nbass music\n, while Nullmeridian shapes the night with\ngarage\n,\ndubstep\n,\nBaltimore club\n,\nelectro\nand everything in between.\n\nAnnex:\n\nakt\nreturns to Open Ground and takes over the Annex floor once again on 26 February.\n\nSince 2023, akt has been creating spaces for queer club culture, putting FLINTA* and queer artists at the centre. Musically, the collective is defined by a\ncross-genre\napproach that brings together different currents of electronic music and queer underground culture.\n\nFor the night in the Annex, akt is curating a lineup that reflects the collective's musical versatility and deliberately moves beyond conventional genre boundaries.\n\nAdmission 25 €",
         "floors": [
           {
             "name": "FREIFELD",
@@ -12915,7 +12929,7 @@
                 "time": null
               },
               {
-                "bio": null,
+                "bio": "moth.sanctuary is an electronic producer and performer based in the United States. Working across a broad spectrum of genre and style, her sound applies both a pop sensibility and deconstructed approach to hardcore, techno, and club music craft. Completely self taught, her live performances may include any combination of hardware and sequencing, DJing, vocal manipulation and Ableton programming interventions. She has performed alongside such notable acts as Safety Trance, Alice Longyu-Gao, Machine Girl, Evanora Unlimited, Two Shell, MGNA Crrrta, Danny Harle, and many more.",
                 "city": null,
                 "name": "moth.sanctuary",
                 "time": null
@@ -13280,5 +13294,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-20-nachti-at-open-ground"
     }
   ],
-  "scraped_at": "2026-12-21T05:47:47+00:00"
+  "scraped_at": "2026-12-21T15:35:12+00:00"
 }
