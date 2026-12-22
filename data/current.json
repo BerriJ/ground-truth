@@ -12722,8 +12722,8 @@
                 "time": null
               },
               {
-                "bio": null,
-                "city": null,
+                "bio": "Carré [kah-RAY] is a producer and DJ based in London via Los Angeles. Named one of Mixmag's \"Top Artists To Watch in 2026,\" she's rapidly established herself as a defining voice in contemporary dubstep, honoring the genre's foundations while pushing it into bold new territories. She's also one of the driving forces behind Fast At Work, the underground party series and label that Resident Advisor dubbed \"one of LA's best warehouse parties.\"",
+                "city": "London",
                 "name": "Carré",
                 "time": null
               },
@@ -12734,7 +12734,7 @@
                 "time": null
               },
               {
-                "bio": null,
+                "bio": "Youngsta should need very little introduction by now. One of the figureheads of dubstep since the very beginning, long-running resident at scene-defining club night FWD>> and the DJ who first played some of the genre’s most-loved anthems, he continues to be a hugely active figure in dubstep’s development. His weekly show on Rinse FM draws deep for new music, helping to expose and break talented new producers, and the founding ethics that defined dubstep in its early years still remain at the heart of his DJ set.",
                 "city": null,
                 "name": "Youngsta",
                 "time": null
@@ -13294,5 +13294,5 @@
       "url": "https://www.openground.club/en/schedule/2027-03-20-nachti-at-open-ground"
     }
   ],
-  "scraped_at": "2026-12-22T00:42:07+00:00"
+  "scraped_at": "2026-12-22T14:11:23+00:00"
 }
